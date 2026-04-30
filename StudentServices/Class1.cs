@@ -10,7 +10,11 @@ namespace StudentServices
     {
         public void StudentOperations()
         {
-            Console.WriteLine("Calling Add method");
+            Console.WriteLine("Calling  Student Operations");
         }
+          public void StudentExams()
+        {
+            Console.WriteLine("Calling Student Exams");
+        
     }
 }
